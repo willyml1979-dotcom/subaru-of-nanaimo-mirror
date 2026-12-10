@@ -1,6 +1,6 @@
 {
   "dealership": "Subaru Of Nanaimo",
-  "generated_at": "2026-12-10T15:06:14",
+  "generated_at": "2026-12-10T15:24:52",
   "vehicle_count": 92,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
@@ -542,17 +542,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Subaru Crosstrek Limited Cvtin Nanaimo",
-      "vin": "JF2GUHNC9T8265530",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/9f277c6ad8e5.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 40364.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Subaru Crosstrek Onyx Cvtin Nanaimo",
       "vin": "JF2GUHFC2T8269580",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/c536ad40064b.html",
@@ -575,17 +564,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Subaru Crosstrek Limited Cvtin Nanaimo",
-      "vin": "JF2GUHNC6T8281331",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/e13c71635859.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 40364.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Subaru Crosstrek Onyx Cvtin Nanaimo",
       "vin": "JF2GUHFC7T8282731",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/30c98b2695c6.html",
@@ -600,28 +578,6 @@
       "name": "New 2026 Subaru Crosstrek Limited Cvtin Nanaimo",
       "vin": "JF2GUHNC4T8273549",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/e47f7f32cc21.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 40364.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Subaru Crosstrek Touring Cvtin Nanaimo",
-      "vin": "JF2GUHDC6T8279578",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/47caa61c1930.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 36864.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Subaru Crosstrek Limited Cvtin Nanaimo",
-      "vin": "JF2GUHNC2T8279611",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/f858d39ef2e0.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Crosstrek",
@@ -664,28 +620,6 @@
     },
     {
       "name": "New 2026 Subaru Crosstrek Touring Cvtin Nanaimo",
-      "vin": "JF2GUHDC7T8289505",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/1ee39dd960a2.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 36864.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Subaru Crosstrek Onyx Cvtin Nanaimo",
-      "vin": "JF2GUHFC3T8289725",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/fb4a62c41a9f.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 38364.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Subaru Crosstrek Touring Cvtin Nanaimo",
       "vin": "JF2GUHDC4T8289896",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/a954a0b7c648.html",
       "year": 2026,
@@ -704,17 +638,6 @@
       "model": "Crosstrek",
       "condition": "new",
       "price": 38364.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "New 2026 Subaru Crosstrek Touring Cvtin Nanaimo",
-      "vin": "JF2GUHDCXT8291667",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/b30da18da9ac.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 36864.0,
       "price_currency": "CAD"
     },
     {
@@ -795,17 +718,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Subaru Crosstrek Convenience Cvtin Nanaimo",
-      "vin": "JF2GUHBC6T8297856",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/71cdbf6308b6.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Crosstrek",
-      "condition": "new",
-      "price": 33864.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2026 Subaru Crosstrek Touring Cvtin Nanaimo",
       "vin": "JF2GUHDC7T8285602",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/4a09e639e458.html",
@@ -828,25 +740,58 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Subaru Forester Convenience 2.5l Cvtin Nanaimo",
-      "vin": "JF2SLDAC1TH468214",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/b0ba037f6016.html",
+      "name": "New 2026 Subaru Crosstrek Convenience Cvtin Nanaimo",
+      "vin": "JF2GUHBC2T8299880",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/77e1cb3ae3e7.html",
       "year": 2026,
       "make": "Subaru",
-      "model": "Forester",
+      "model": "Crosstrek",
       "condition": "new",
-      "price": 35627.0,
+      "price": 33864.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Subaru Forester Convenience 2.5l Cvtin Nanaimo",
-      "vin": "JF2SLDAC9TH472804",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/e2fad11cc152.html",
+      "name": "New 2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
+      "vin": "JF2SLDDC8TH460400",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/268f7076159b.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 35997.0,
+      "price": 40497.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
+      "vin": "JF2SLDDC7TH472022",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/5725ec2711d1.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 40497.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
+      "vin": "JF2SLDDC6TH470049",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/ac08e2e52ed8.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 40497.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
+      "vin": "JF2SLDDC5TH471791",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/12969bbf90a2.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 40497.0,
       "price_currency": "CAD"
     },
     {
@@ -857,18 +802,18 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 35997.0,
+      "price": 35497.0,
       "price_currency": "CAD"
     },
     {
-      "name": "New 2026 Subaru Forester Convenience 2.5l Cvtin Nanaimo",
-      "vin": "JF2SLDAC0TH476479",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/e42375bcdf7e.html",
+      "name": "New 2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
+      "vin": "JF2SLDDC8TH476483",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/d3382cdee466.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 35627.0,
+      "price": 40497.0,
       "price_currency": "CAD"
     },
     {
@@ -879,7 +824,18 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "new",
-      "price": 35964.0,
+      "price": 35464.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
+      "vin": "JF2SLDDC2TH472025",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/5fdb420ac09b.html",
+      "year": 2026,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "new",
+      "price": 40497.0,
       "price_currency": "CAD"
     },
     {
@@ -927,17 +883,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "New 2027 Subaru Crosstrek Hybrid Onyxin Nanaimo",
-      "vin": "JF2GUSGD0V8208607",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/6e66f02ea79f.html",
-      "year": 2027,
-      "make": "Subaru",
-      "model": "Crosstrek Hybrid",
-      "condition": "new",
-      "price": 40127.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "New 2027 Subaru Crosstrek Touring Cvtin Nanaimo",
       "vin": "JF2GUHDC2V8208042",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/eeeb041fa556.html",
@@ -946,6 +891,61 @@
       "model": "Crosstrek",
       "condition": "new",
       "price": 37027.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Subaru Crosstrek Convenience Cvtin Nanaimo",
+      "vin": "JF2GUHBC0V8206695",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/c166ebbcc242.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 33827.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Subaru Crosstrek Onyx Cvtin Nanaimo",
+      "vin": "JF2GUHFC8V8206230",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/991b9c85839d.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 38527.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Subaru Crosstrek Onyx Cvtin Nanaimo",
+      "vin": "JF2GUHFC5V8206248",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/e3545a1c48b0.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 38827.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Subaru Crosstrek Convenience Cvtin Nanaimo",
+      "vin": "JF2GUHBC5V8206269",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/e4ab1e9cb8d1.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 33827.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "New 2027 Subaru Crosstrek Onyx Cvtin Nanaimo",
+      "vin": "JF2GUHFC1V8209261",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/new/2e8239b7c904.html",
+      "year": 2027,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "new",
+      "price": 38527.0,
       "price_currency": "CAD"
     }
   ]
