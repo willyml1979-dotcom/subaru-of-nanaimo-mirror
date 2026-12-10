@@ -1,16 +1,64 @@
 {
   "dealership": "Subaru Of Nanaimo",
-  "generated_at": "2026-11-18T20:37:05",
-  "vehicle_count": 94,
+  "generated_at": "2026-12-10T15:06:14",
+  "vehicle_count": 92,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Subaru Outback 2012 for salein Nanaimo",
+      "vin": "4S4BRGBC7C3217879",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/da60a21f2929.html",
+      "condition": "used",
+      "price": 11900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Elantra 2013 for salein Nanaimo",
+      "vin": "5NPDH4AE0DH365024",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/b0fbc8eddf14.html",
+      "condition": "used",
+      "price": 8490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Nissan Rogue 2015 for salein Nanaimo",
+      "vin": "5N1AT2MM0FC876798",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/78f1b9b558e9.html",
+      "condition": "used",
+      "price": 12900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Forester 2015 for salein Nanaimo",
+      "vin": "JF2SJCBC3FH449053",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/e880fa8ab579.html",
+      "condition": "used",
+      "price": 16900.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "Toyota Camry 2015 for salein Nanaimo",
       "vin": "4T1BF1FK7FU957860",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/cd43068c893a.html",
       "condition": "used",
       "price": 19900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Colorado 2017 for salein Nanaimo",
+      "vin": "1GCGTDEN3H1199505",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/89ad76fb60f8.html",
+      "condition": "used",
+      "price": 18900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Hyundai Tucson 2017 for salein Nanaimo",
+      "vin": "KM8J33A43HU397475",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/781d0ec1d12f.html",
+      "condition": "used",
+      "price": 12900.0,
       "price_currency": "CAD"
     },
     {
@@ -22,14 +70,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Honda Accord Sedan 2018 for salein Nanaimo",
-      "vin": "1HGCV1F33JA801119",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/d06b420ef911.html",
-      "condition": "used",
-      "price": 18900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Honda CR-V 2018 for salein Nanaimo",
       "vin": "2HKRW2H21JH129957",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/8f716ab00d39.html",
@@ -38,19 +78,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Subaru Forester 2018 for salein Nanaimo",
-      "vin": "JF2SJEMC1JH593279",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/26e72d301da5.html",
+      "name": "Honda HR-V 2019 for salein Nanaimo",
+      "vin": "3CZRU6H22KM102141",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/e5fc08199f94.html",
       "condition": "used",
-      "price": 18900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "BMW 330i 2019 for salein Nanaimo",
-      "vin": "WBA5R7C56KAJ78629",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/6193ab4eb6f1.html",
-      "condition": "used",
-      "price": 25900.0,
+      "price": 23600.0,
       "price_currency": "CAD"
     },
     {
@@ -58,7 +90,15 @@
       "vin": "WBXJG9C01L5P87468",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/04bc6a898967.html",
       "condition": "used",
-      "price": 20900.0,
+      "price": 19900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Subaru Outback 2020 for salein Nanaimo",
+      "vin": "4S4BTHPD0L3226707",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/084da78a4d14.html",
+      "condition": "used",
+      "price": 31900.0,
       "price_currency": "CAD"
     },
     {
@@ -78,51 +118,11 @@
       "price_currency": "CAD"
     },
     {
-      "name": "Subaru Forester 2021 for salein Nanaimo",
-      "vin": "JF2SKEXCXMH546085",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/4230a644d709.html",
-      "condition": "used",
-      "price": 31900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "Chrysler Pacifica 2022 for salein Nanaimo",
       "vin": "2C4RC3BG9NR113131",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/1f7954d9769a.html",
       "condition": "used",
-      "price": 29900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Nissan Pathfinder 2022 for salein Nanaimo",
-      "vin": "5N1DR3CE8NC202246",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/ca808b39c40c.html",
-      "condition": "used",
-      "price": 32900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "BMW X3 2023 for salein Nanaimo",
-      "vin": "5UX63DP07P9N64411",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/c455c8d9ab23.html",
-      "condition": "used",
-      "price": 44900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "GMC Sierra 1500 2023 for salein Nanaimo",
-      "vin": "3GTUUCEDXPG120087",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/42cb24662b7f.html",
-      "condition": "used",
-      "price": 46900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "Toyota Prius Prime 2023 for salein Nanaimo",
-      "vin": "JTDACACU0P3010455",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/baa8aaacb20f.html",
-      "condition": "used",
-      "price": 33900.0,
+      "price": 28900.0,
       "price_currency": "CAD"
     },
     {
@@ -139,6 +139,14 @@
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/b33f874cfc75.html",
       "condition": "used",
       "price": 34900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Lexus UX 2025 for salein Nanaimo",
+      "vin": "JTHUCJDH2S2008024",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/19f3050d820b.html",
+      "condition": "used",
+      "price": 45900.0,
       "price_currency": "CAD"
     },
     {
@@ -182,14 +190,80 @@
       "price_currency": "CAD"
     },
     {
+      "name": "2012 Subaru Outback 2.5 I Touringin Nanaimo",
+      "vin": "4S4BRGBC7C3217879",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/26b960923e60.html",
+      "year": 2012,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "used",
+      "price": 11900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2013 Hyundai Elantra Gl 6spin Nanaimo",
+      "vin": "5NPDH4AE0DH365024",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/768c3d78c852.html",
+      "year": 2013,
+      "make": "Hyundai",
+      "model": "Elantra",
+      "condition": "used",
+      "price": 8490.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Nissan Rogue Sv Awd Cvtin Nanaimo",
+      "vin": "5N1AT2MM0FC876798",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/8b2488dbaf95.html",
+      "year": 2015,
+      "make": "Nissan",
+      "model": "Rogue",
+      "condition": "used",
+      "price": 12900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2015 Subaru Forester 2.5i Atin Nanaimo",
+      "vin": "JF2SJCBC3FH449053",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/cc8ff7a078e1.html",
+      "year": 2015,
+      "make": "Subaru",
+      "model": "Forester",
+      "condition": "used",
+      "price": 16900.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2015 Toyota Camry 4-Door Sedan Xse 6ain Nanaimo",
       "vin": "4T1BF1FK7FU957860",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/59d993701240.html",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/20cef2bd07a0.html",
       "year": 2015,
       "make": "Toyota",
       "model": "Camry",
       "condition": "used",
       "price": 19900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Chevrolet Colorado Crew 4x4 Z71 Longin Nanaimo",
+      "vin": "1GCGTDEN3H1199505",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/00bf8e221183.html",
+      "year": 2017,
+      "make": "Chevrolet",
+      "model": "Colorado",
+      "condition": "used",
+      "price": 18900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2017 Hyundai Tucson Fwd 2.0l Premiumin Nanaimo",
+      "vin": "KM8J33A43HU397475",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/2a71e73fb3f8.html",
+      "year": 2017,
+      "make": "Hyundai",
+      "model": "Tucson",
+      "condition": "used",
+      "price": 12900.0,
       "price_currency": "CAD"
     },
     {
@@ -204,20 +278,9 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Honda Accord Sedan 1.5t Sport-Hsin Nanaimo",
-      "vin": "1HGCV1F33JA801119",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/f5c8090d1864.html",
-      "year": 2018,
-      "make": "Honda",
-      "model": "Accord",
-      "condition": "used",
-      "price": 18900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2018 Honda CR-V Ex-L Awd Back-Upin Nanaimo",
+      "name": "2018 Honda CR-V Lx Awd Back-Upin Nanaimo",
       "vin": "2HKRW2H21JH129957",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/cdbd18afd959.html",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/530f84c96f2d.html",
       "year": 2018,
       "make": "Honda",
       "model": "CR-V",
@@ -226,25 +289,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2018 Subaru Forester 2.5i Touringin Nanaimo",
-      "vin": "JF2SJEMC1JH593279",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/ed114e6a0a93.html",
-      "year": 2018,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 18900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2019 BMW 330i Xdrive Sedanin Nanaimo",
-      "vin": "WBA5R7C56KAJ78629",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/6a893997f6af.html",
+      "name": "2019 Honda HR-V Sport-Hs 4wdin Nanaimo",
+      "vin": "3CZRU6H22KM102141",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/09d276b226ad.html",
       "year": 2019,
-      "make": "BMW",
-      "model": "330i Xdrive Sedanin Nanaimo",
+      "make": "Honda",
+      "model": "HR-V",
       "condition": "used",
-      "price": 25900.0,
+      "price": 23600.0,
       "price_currency": "CAD"
     },
     {
@@ -255,7 +307,18 @@
       "make": "BMW",
       "model": "X1",
       "condition": "used",
-      "price": 20900.0,
+      "price": 19900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2020 Subaru Outback 2.4l Premier Xtin Nanaimo",
+      "vin": "4S4BTHPD0L3226707",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/c7ccfd3c6c15.html",
+      "year": 2020,
+      "make": "Subaru",
+      "model": "Outback",
+      "condition": "used",
+      "price": 31900.0,
       "price_currency": "CAD"
     },
     {
@@ -281,17 +344,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Subaru Forester Premier Cvt Lanein Nanaimo",
-      "vin": "JF2SKEXCXMH546085",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/69120fff7bfc.html",
-      "year": 2021,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 31900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2022 Chrysler Pacifica Limited Awdin Nanaimo",
       "vin": "2C4RC3BG9NR113131",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/c06f97e3fe15.html",
@@ -299,62 +351,29 @@
       "make": "Chrysler",
       "model": "Pacifica",
       "condition": "used",
-      "price": 29900.0,
+      "price": 28900.0,
       "price_currency": "CAD"
     },
     {
-      "name": "2022 Nissan Pathfinder Sl Awd V6in Nanaimo",
-      "vin": "5N1DR3CE8NC202246",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/5bf50a20ada8.html",
-      "year": 2022,
-      "make": "Nissan",
-      "model": "Pathfinder",
-      "condition": "used",
-      "price": 32900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 BMW X3 Xdrive30ein Nanaimo",
-      "vin": "5UX63DP07P9N64411",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/d80081031b9e.html",
-      "year": 2023,
-      "make": "BMW",
-      "model": "X3",
-      "condition": "used",
-      "price": 44900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 GMC Sierra 1500 Crew Cab 4x4in Nanaimo",
-      "vin": "3GTUUCEDXPG120087",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/573fc3610a42.html",
-      "year": 2023,
-      "make": "GMC",
-      "model": "Sierra 1500 Crew Cab 4x4in Nanaimo",
-      "condition": "used",
-      "price": 46900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2023 Toyota Prius Prime XSEin Nanaimo",
-      "vin": "JTDACACU0P3010455",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/f8b10211a95d.html",
-      "year": 2023,
-      "make": "Toyota",
-      "model": "Prius Prime",
-      "condition": "used",
-      "price": 33900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Subaru Crosstrek Convenience Cvtin Nanaimo",
-      "vin": "JF2GUABC6RH896319",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/32ae8d4d2b9c.html",
+      "name": "2024 Subaru Crosstrek Onyx Cvtin Nanaimo",
+      "vin": "JF2GUHFC3RH311439",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/83e3b4c19016.html",
       "year": 2024,
       "make": "Subaru",
       "model": "Crosstrek",
       "condition": "used",
-      "price": 25900.0,
+      "price": 29900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2024 Subaru Crosstrek Onyx Cvtin Nanaimo",
+      "vin": "JF2GUHFC8RH261363",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/1c395118d2d2.html",
+      "year": 2024,
+      "make": "Subaru",
+      "model": "Crosstrek",
+      "condition": "used",
+      "price": 28900.0,
       "price_currency": "CAD"
     },
     {
@@ -366,6 +385,17 @@
       "model": "Forester",
       "condition": "used",
       "price": 34900.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Lexus UX 300h Awdin Nanaimo",
+      "vin": "JTHUCJDH2S2008024",
+      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/9d15565b81ff.html",
+      "year": 2025,
+      "make": "Lexus",
+      "model": "UX",
+      "condition": "used",
+      "price": 45900.0,
       "price_currency": "CAD"
     },
     {
@@ -398,7 +428,7 @@
       "make": "Subaru",
       "model": "Forester",
       "condition": "used",
-      "price": 38900.0,
+      "price": 37900.0,
       "price_currency": "CAD"
     },
     {
@@ -446,28 +476,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
-      "vin": "JF2SLDDCXTH462231",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/0ca2bff35313.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 39900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Sport 2.5l Cvtin Nanaimo",
-      "vin": "JF2SLDHC8TH460438",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/162afa387b3c.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 41900.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2026 Subaru Forester Sport 2.5l Cvtin Nanaimo",
       "vin": "JF2SLDHC3TH462274",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/92aabea422c0.html",
@@ -480,41 +488,8 @@
     },
     {
       "name": "2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
-      "vin": "JF2SLDDC0TH462075",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/754f7b59f949.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 39900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
       "vin": "JF2SLDDC4TH462192",
       "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/40896a62dcad.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 39900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Sport 2.5l Cvtin Nanaimo",
-      "vin": "JF2SLDHC0TH460501",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/1d0ad9114491.html",
-      "year": 2026,
-      "make": "Subaru",
-      "model": "Forester",
-      "condition": "used",
-      "price": 41900.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2026 Subaru Forester Touring 2.5l Cvtin Nanaimo",
-      "vin": "JF2SLDDC0TH462187",
-      "url": "https://willyml1979-dotcom.github.io/subaru-of-nanaimo-mirror/used/babdde420a5e.html",
       "year": 2026,
       "make": "Subaru",
       "model": "Forester",
